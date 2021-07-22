@@ -1,3 +1,5 @@
+**ПЕРВАЯ ЧАСТ ТЗ**
+
 Здесь создание таблиц и наполнение тестовыми данными
 CREATE TABLE task_status  ( 
 issue_key INT(8) UNSIGNED, 
@@ -49,3 +51,5 @@ AND
 task_status.status = 'in progress'
 AND
 task_status.start_time BETWEEN '2021-04-01 00:00:00' AND '2021-04-30 23:59:59';
+
+**ВТОРАЯ ЧАСТЬ ТЗ**
